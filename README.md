@@ -2,7 +2,7 @@
 
 Landing page de **Lambda**, agencia de inteligencia artificial que diseña, construye e integra automatizaciones a medida para empresas.
 
-🔗 **Landing en vivo:** _pendiente de desplegar_
+🔗 **Landing en vivo:** [demo-frontend-topaz.vercel.app](https://demo-frontend-topaz.vercel.app/)
 
 ## Vista previa
 
